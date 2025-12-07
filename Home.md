@@ -109,9 +109,7 @@ Durante a ingestão, o PPC aplica transformações automáticas em colunas multi
 
 Clone o repositório e instale as dependências:
 
-Bash
-
-```
+```bash
 git clone https://github.com/emanuelumbelino/prot-pipeline-creator.git
 cd prot-pipeline-creator
 pip install pandas
@@ -123,9 +121,7 @@ Para executar todos os pipelines demonstrativos (Reino, Enzimas e Análogas) em 
 
 1.  Execute o `main.py`, passando o caminho para seu arquivo `.tsv`:
     
-    Bash
-    
-    ```
+    ```bash
     python main.py data/file/path.tsv
     ```
     
@@ -140,17 +136,13 @@ Se você deseja filtrar, por exemplo, apenas **Oxidoredutases de Bactérias que 
     
 2.  Importe a classe principal:
     
-    Python
-    
-    ```
+    ```py
     from src.protein_dataframe import PPC_Dataframe
     ```
     
 3.  Carregue e filtre os dados encadeando as propriedades:
     
-    Python
-    
-    ```
+    ```py
     # Carregar
     df = PPC_Dataframe('caminho/para/seu_arquivo.tsv')
     
